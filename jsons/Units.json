@@ -64,7 +64,7 @@
 	{ //Chile's
 		"name": "Liberator Scuadron",
 		"replaces": "Frigate",
-		"unitType": "WaterRanged",
+		"unitType": "Ranged Water",
 		"movement": 5,
 		"strength": 25,
 		"rangedStrength": 28,
